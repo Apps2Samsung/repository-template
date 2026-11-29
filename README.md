@@ -85,6 +85,12 @@ Still stuck? Ask in [Discussions](https://github.com/Apps2Samsung/tizen-communit
 
 For each new version, make a new release the same way with a higher version number.
 
+**Want people to test a version first?** Tick **Set as a pre-release** when you publish it, and make
+sure the version inside your `.wgt` or `.tpk` is higher than your last normal release. It is then
+offered as your app's beta, only to people who turned on beta versions in Apps2Samsung; everyone
+else keeps getting your last normal release. When you are happy with it, publish it as a normal
+release and the beta label is gone.
+
 ## Good to know
 
 - **Your list is signed again every day**, even when nothing changed: Apps2Samsung stops trusting a
